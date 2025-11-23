@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <link rel="icon" href="assets/images/favicon-32x32.png">
+        <title>Newsletter</title>
+        <link rel="stylesheet" href="style.css">  
+    </head>
+    <body>
+        <!-- SignUp form start-->
+        <div class="one">
+        <div class="pic">
+        <picture>
+            <source media="(min-width: 900px)" srcset="./assets/images/illustration-sign-up-desktop.svg">
+            <source media="(min-width: 700px)" srcset="./assets/images/illustration-sign-up-tablet.svg">
+            <img id="mobile" src="assets/images/illustration-sign-up-mobile.svg" alt="illustration">
+        </picture>
+        </div>
+        <div class="write">
+        <h1>Stay updated!</h1>
+        <p>Join 60,000+ product managers receiving monthly updates on:</p>
+        <ul>
+            <li>Product discovery and building what matters</li>
+            <li>Measuring to ensure updates are a success</li>
+            <li>And much more!</li>
+        </ul>
+        <form>
+            <div>
+                <div class="wer">
+                <label for="mail">Email address</label>
+                <span class="error">Valid email required</span>
+                </div>
+                <input type="email" id="mail" placeholder="email@company.com">
+                <button id="btn">Subscribe to monthly newsletter</button>
+            </div>
+        </form>
+        </div>
+        </div>
+
+        <!--SignUp form end-->
+
+         <!-- Success message start -->
+        <div class="two hidden">
+        <div id="words">
+        <img id="goodicon" src="assets/images/icon-success.svg" alt="iconsuccess" >
+        <p id="bigfont">Thanks for subscribing!</p>
+        <p> A confirmation email has been sent to <span id="usermail"></span> 
+  Please open it and click the button inside to confirm your subscription.</p>
+        <button id="dismiss">Dismiss message</button>
+        </div>
+        </div>
+         <!-- Success message end -->
+          <script src="form.js"></script>
+    </body>
+</html>

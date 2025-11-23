@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --Red: hsl(4, 100%, 67%);
+    --Blue800: hsl(234, 29%, 20%);
+    --Blue700: hsl(235, 18%, 26%);
+    --Grey: hsl(0, 0%,58%);
+    --White: hsl(0, 0%, 100%);
+}
+body{
+    font-family: "Roboto";
+    background-color: var(--Blue800);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    font-size: 16px;
+}
+
+
+.one{
+    display: flex;
+    flex-direction: column;
+    background-color: var(--White);
+    min-height: 100vh;
+    width: 100%;
+      
+}
+.write{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.pic img{
+    width: 100%;
+}
+
+.two{
+    background-color: var(--White);
+    min-height: 100vh;
+    width: 100%;  
+    display: flex;
+    align-items: center;
+}
+.hidden{
+    display: none;
+}
+input,button{
+    width: 100%;
+    padding: 0.7rem;
+    border-radius: 8px;
+    margin: 10px 0;
+    cursor: pointer;
+}
+input{
+    border: 1px solid #ccc;
+}
+input:focus{
+    border: 1px solid black;
+    outline: none;
+}
+input:not(:focus):invalid{
+    color: var(--Red);
+    border: 1px solid var(--Red);
+}
+
+ul{
+    list-style-image: url('assets/images/icon-list.svg');
+}
+ul li{
+    list-style-position: inside;
+    margin: 10px 0;
+}
+#btn{
+    background-color: var(--Blue800);
+    color: white;
+    border: none;
+}
+button:hover{
+    background-image: linear-gradient(to right,rgb(255, 98, 0), orange);
+}
+.wer{
+    width: 100%;
+    display: flex;
+    font-size: small;
+}
+.wer > .error{
+    margin-left: auto;
+    color: var(--Red);
+    display: none;
+}
+.wer:has(:not(:focus):invalid) input{
+    background-color: pink;
+}
+
+#words{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    padding-top: 45%;
+    padding-inline: 25px;
+    gap: 20px;
+}
+#usermail{
+    font-weight: 700;
+}
+#dismiss{
+    margin-top: auto;
+    margin-bottom: 30px;
+    border: none;
+    background-color: var(--Blue800);
+    color: white;
+}
+
+#goodicon{
+    width: 4rem;
+}
+#bigfont{
+    font-weight: 700;
+    font-size: 2.7rem;
+}
+
+
+@media (min-width: 900px){
+    .one{
+        flex-direction: row-reverse;
+        width:60%;
+        min-height: 70%;
+        border-radius: 1rem;
+        padding: 15px;
+    }
+    .two{
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30%;
+        min-height: 50vh;
+        border-radius: 1.5rem;
+        padding: 2rem;
+    }
+    #dismiss{
+        margin-bottom: 0;
+    }
+    #words{
+        padding-top: 0;
+        height: 50%;
+        gap: 2rem;
+
+    }
+    .pic img{
+        height: 100%;
+        object-fit:cover;
+        object-position: right;
+        border-radius: 10px
+    }
+    .write{
+        padding: 3rem;
+    }
+    .pic{
+    border-radius: inherit;
+}
+}
